@@ -46,10 +46,10 @@
     "@typescript-eslint/parser": "^8.64.0",
     "eslint": "^10.7.0",
     "husky": "^9.1.7",
-    "jest": "^30.4.2",
+    "jest": "^30.5.0",
     "prettier": "^3.9.5",
     "standard-version": "^9.5.0",
-    "ts-jest": "^29.4.11",
+    "ts-jest": "^29.4.12",
     "ts-node": "^10.9.2",
     "typescript": "^5.7.0"
   }
